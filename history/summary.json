@@ -182,7 +182,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "53.22%",
+    "uptimeYear": "53.25%",
     "time": 220,
     "timeDay": 258,
     "timeWeek": 265,
@@ -369,17 +369,17 @@
     "url": "https://www.labangmore.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.labangmore.com.ico",
     "slug": "labangmore",
-    "status": "down",
+    "status": "up",
     "uptime": "91.05%",
-    "uptimeDay": "25.22%",
-    "uptimeWeek": "14.99%",
+    "uptimeDay": "18.07%",
+    "uptimeWeek": "15.01%",
     "uptimeMonth": "7.08%",
-    "uptimeYear": "54.25%",
+    "uptimeYear": "54.21%",
     "time": 4712,
-    "timeDay": 199,
-    "timeWeek": 207,
-    "timeMonth": 193,
-    "timeYear": 5652,
+    "timeDay": 264,
+    "timeWeek": 215,
+    "timeMonth": 196,
+    "timeYear": 5642,
     "dailyMinutesDown": {
       "2026-04-08": 74,
       "2026-04-09": 39,
@@ -600,7 +600,7 @@
       "2026-12-17": 1172,
       "2026-12-16": 1440,
       "2026-12-18": 1165,
-      "2026-12-19": 812
+      "2026-12-19": 977
     }
   },
   {
@@ -620,7 +620,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 1070,
+      "2026-12-19": 1237,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1004,7 +1004,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 1070,
+      "2026-12-19": 1237,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1388,7 +1388,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 1070,
+      "2026-12-19": 1237,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1761,7 +1761,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/superbullet.iptime.org.ico",
     "slug": "counterce-client",
     "status": "down",
-    "uptime": "29.26%",
+    "uptime": "29.25%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1772,7 +1772,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 1070,
+      "2026-12-19": 1237,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
