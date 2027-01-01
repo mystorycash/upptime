@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "58.24%",
     "time": 2570,
-    "timeDay": 2489,
-    "timeWeek": 2536,
-    "timeMonth": 2476,
-    "timeYear": 2595,
+    "timeDay": 2637,
+    "timeWeek": 2599,
+    "timeMonth": 2481,
+    "timeYear": 2598,
     "dailyMinutesDown": {
       "2026-06-07": 68,
       "2026-11-18": 548,
@@ -178,15 +178,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/salaryn.com.ico",
     "slug": "salaryn",
     "status": "up",
-    "uptime": "73.36%",
+    "uptime": "73.38%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "56.36%",
+    "uptimeYear": "56.64%",
     "time": 218,
-    "timeDay": 126,
-    "timeWeek": 163,
-    "timeMonth": 215,
+    "timeDay": 264,
+    "timeWeek": 173,
+    "timeMonth": 216,
     "timeYear": 218,
     "dailyMinutesDown": {
       "2026-06-08": 689,
@@ -347,7 +347,6 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
       "2026-08-09": 26,
       "2026-08-23": 16
     }
@@ -358,16 +357,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.labangmore.com.ico",
     "slug": "labangmore",
     "status": "down",
-    "uptime": "90.59%",
+    "uptime": "90.54%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "11.16%",
     "uptimeMonth": "6.29%",
-    "uptimeYear": "51.56%",
+    "uptimeYear": "51.29%",
     "time": 4713,
-    "timeDay": 268,
-    "timeWeek": 213,
+    "timeDay": 219,
+    "timeWeek": 223,
     "timeMonth": 208,
-    "timeYear": 5432,
+    "timeYear": 5423,
     "dailyMinutesDown": {
       "2026-04-14": 30,
       "2026-04-17": 131,
@@ -591,7 +590,8 @@
       "2026-12-25": 1211,
       "2026-12-24": 1440,
       "2026-12-26": 543,
-      "2026-12-31": 321,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -604,18 +604,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/super.labangmore.com.ico",
     "slug": "labangmore-admin",
     "status": "down",
-    "uptime": "79.95%",
+    "uptime": "79.91%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 172,
+    "time": 168,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 321,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -978,8 +979,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -988,18 +988,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.labangmore.com.ico",
     "slug": "labangmore-api",
     "status": "down",
-    "uptime": "79.95%",
+    "uptime": "79.91%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 3425,
+    "time": 3428,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 321,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1362,8 +1363,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1372,18 +1372,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.labangmore.com.ico",
     "slug": "labangmore-api-test",
     "status": "down",
-    "uptime": "79.66%",
+    "uptime": "79.61%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 4476,
+    "time": 4495,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 321,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1746,8 +1747,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1756,7 +1756,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/superbullet.iptime.org.ico",
     "slug": "counterce-client",
     "status": "down",
-    "uptime": "29.08%",
+    "uptime": "29.06%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -1767,7 +1767,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 321,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -2130,8 +2131,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   }
 ]
